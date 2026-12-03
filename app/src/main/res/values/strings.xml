@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Rick and Morty</string>
+    <string name="characters">Персонажи</string>
+    <string name="character">Персонаж</string>
+    <string name="back">Назад</string>
+    <string name="no_characters">Персонажей нет</string>
+    <string name="characters_load_error">Не удалось загрузить список персонажей</string>
+    <string name="next_page_error">Не удалось загрузить следующую страницу</string>
+    <string name="character_load_error">Не удалось загрузить сведения о персонаже</string>
+    <string name="retry">Повторить</string>
+    <string name="species">Вид: %1$s</string>
+    <string name="type">Подвид: %1$s</string>
+    <string name="status">Статус: %1$s</string>
+    <string name="gender">Пол: %1$s</string>
+    <string name="origin">Происхождение: %1$s</string>
+    <string name="location">Последнее известное местоположение: %1$s</string>
+    <string name="episodes">Серии</string>
+    <string name="no_episodes">Нет сведений о сериях</string>
+    <string name="episode_title">%1$s · %2$s</string>
+</resources>
